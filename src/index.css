@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/pagination";
+@import "swiper/css/autoplay";
+
+
+
+@theme {
+    --color-primary: #E8563A;
+    --color-secondary: #FFFFFF;
+    --color-accent: #f1faee;
+    --color-dark: #1d3557;
+    --color-light: #a8dadc;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.backface-hidden {
+    backface-visibility: hidden;
+}
